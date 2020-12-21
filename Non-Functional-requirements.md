@@ -18,3 +18,5 @@
 9.The admin should be able to view the lists of their products. 
 
 10.The admin should be able to view list of orders with details. 
+
+11.Application should display a page for a customer to write his or her recommendations on the overview of the services that he or she  has got
