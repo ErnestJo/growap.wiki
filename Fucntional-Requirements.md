@@ -43,3 +43,7 @@
 
 22.The admin should be able to update order status.
 
+23.Admin has access to monitor everything in the online grocery shop
+
+24.The customer has to fill a form providing his/her name, number, address, city delivery time slot and payment method (cash on delivery) after he/she check out from the shopping cart
+
