@@ -42,6 +42,6 @@
 * Functionality testing
 * Database testing
 
-6.	**PROJECT FINALIZATION**
+**6.	**PROJECT FINALIZATION**
 
 
