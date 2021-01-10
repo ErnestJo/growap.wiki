@@ -8,18 +8,18 @@
 * setup working strategies or scopes.
 *Gathering required information
 
-
+   
 
 **2.	REQUIREMENT ANALYSIS.**
 
-**SUB TASKS.**
+ **SUB TASKS.**
 * Identifying core functionalities
 * Understanding business logic
 
 
 **3.	PROJECT DESIGNING.**
 
-**SUB TASKS.**
+ **SUB TASKS.**
 * User interface designing
 * Functionality design
 * UML Design
@@ -37,7 +37,7 @@
 
 **5.	PROJECT TEST**
 
- **SUB TASKS.**
+  **SUB TASKS.**
 * Error testing
 * Functionality testing
 * Database testing
