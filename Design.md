@@ -12,7 +12,7 @@ _Figure i Flow chart for administration to add a new product_
 
 [[DESIGN/BusinessFlowDiagram.png]]
 
-_Figure ii Flow chart for customer registration_
+_Figure ii Business flow chart for customer registration_
 
 ## Data flow
 
