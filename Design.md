@@ -6,13 +6,13 @@ This is the modeling section that holds the system functionalities in a diagramm
 
 [[DESIGN/FlowChart.png]]
 
-_Figure ii Flow chart for administration to add a new product_
+_Figure i Flow chart for administration to add a new product_
 
 ### BUSINESS SYSTEM FLOW/ FLOW CHART FOR CUSTOMER REGISTRATION
 
 [[DESIGN/BusinessFlowDiagram.png]]
 
-_Figure iii Flow chart for customer registration_
+_Figure ii Flow chart for customer registration_
 
 ## Data flow
 
@@ -22,7 +22,7 @@ This shows how data starts to flows (circulated) from supermarkets to users and 
 
 [[DESIGN/DFD.png]]
 
-_Figure iv Groceries web application data flow_
+_Figure iii Groceries web application data flow_
 
 So a client makes an order via the groceries web application, then the order is sent to the supermarket technician and store in the database.
 
@@ -38,6 +38,6 @@ This shows the entities of grocery web applications alongside their attributes a
 
 [[DESIGN/ERD.png]]
 
-_Figure v Entity relational diagram groceries web application_
+_Figure iv Entity relational diagram groceries web application_
 
 This is most effectively used to represent the tables that are going to be used in the groceries web application.
