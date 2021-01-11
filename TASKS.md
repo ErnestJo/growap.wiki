@@ -54,6 +54,8 @@ The dependency between the tasks is shown by the red arrow crossing the tasks.
 The tasks in orange color have dependency with each other.
 
 ## DIAGRAM SHOWING TASKS, TIME PLAN AND DEPENDENCY.
+![image](https://user-images.githubusercontent.com/67320036/104236723-0c063f00-5468-11eb-9113-f12ec2a19a6c.png)
+
 
 
 
