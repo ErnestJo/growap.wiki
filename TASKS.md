@@ -48,11 +48,12 @@
 ## T8. Maintenance Plan Layout(2)
 
 
-
+### NOTE.
 The numbers in brackets in every task is the estimated time required to conduct and finish the task.
 The dependency between the tasks is shown by the red arrow crossing the tasks.
 The tasks in orange color have dependency with each other.
 
+## DIAGRAM SHOWING TASKS, TIME PLAN AND DEPENDENCY.
 
 
 
