@@ -1,4 +1,4 @@
-STRATEGIES FOR SOLVING RISKIES
+## STRATEGIES FOR SOLVING RISKIES
 
 1.Avoid mismanagement of budget handling
 
