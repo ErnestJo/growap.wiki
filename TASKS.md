@@ -1,5 +1,5 @@
-**TASKS.**
-1. 	**PROJECT PLANNING.**
+## **TASKS.**
+## 1. 	**PROJECT PLANNING.**
 
 **SUB TASKS.**
 * Project proposal
@@ -10,14 +10,14 @@
 
    
 
-**2.	REQUIREMENT ANALYSIS.**
+## **2.	REQUIREMENT ANALYSIS.**
 
  **SUB TASKS.**
 * Identifying core functionalities
 * Understanding business logic
 
 
-**3.	PROJECT DESIGNING.**
+## **3.	PROJECT DESIGNING.**
 
  **SUB TASKS.**
 * User interface designing
@@ -25,7 +25,7 @@
 * UML Design
 * Database design
 
-**4.	PROJECT IMPLEMENTATION**
+## **4.	PROJECT IMPLEMENTATION**
 
   **SUB TASKS.**
 * Verifying requirements
@@ -35,13 +35,13 @@
 * Functionality integrations
 * Database development
 
-**5.	PROJECT TEST**
+## **5.	PROJECT TEST**
 
   **SUB TASKS.**
 * Error testing
 * Functionality testing
 * Database testing
 
-**6.	PROJECT FINALIZATION**
+## **6.	PROJECT FINALIZATION**
 
 
